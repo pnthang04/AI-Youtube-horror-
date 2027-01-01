@@ -31,3 +31,6 @@ episodes/*
 !episodes/001-ma-da/
 episodes/001-ma-da/audio/
 !**/.gitkeep
+# private working notes
+episodes/*/publishing/CACH-DANG.md
+episodes/*/status.json
