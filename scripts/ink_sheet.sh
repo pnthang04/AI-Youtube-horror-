@@ -1,0 +1,4 @@
+# ink_sheet.sh EPISODE SECONDS LANG OUT.png SEC...: stills of the film, two browsers at a time, on one 4x5 sheet (20 pictures, about 13 s)
+export PATH="$(ls -d "$(cygpath -u "$LOCALAPPDATA")"/Microsoft/WinGet/Packages/Gyan.FFmpeg*/ffmpeg-*/bin | tail -1):$PATH" INK_STALL=25000; E=$1; N=$2; L=$3; O=$4; shift 4; D=output/ink/$(basename $O .png); rm -rf $D; n=$(( ($#+1)/2 ))
+timeout 80 node scripts/render_ink.mjs $E $L shots.ink.js 0 $N stills $D "${@:1:$n}" 2>&1 | head -4 & timeout 80 node scripts/render_ink.mjs $E $L shots.ink.js 0 $N stills $D "${@:$((n+1))}" 2>&1 | head -4 & wait
+for f in $D/t*.jpg; do b=$(basename $f .jpg); printf "%s %s\n" "$(echo ${b#t} | sed 's/^0*//')" "$f"; done | sort -n | awk '{print $2}' > $D/l.txt; cat $(cat $D/l.txt) | ffmpeg -v error -y -f image2pipe -c:v mjpeg -i - -vf "scale=600:-1,tile=4x5" -frames:v 1 $O; wc -l < $D/l.txt

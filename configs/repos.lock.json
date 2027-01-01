@@ -1,0 +1,9 @@
+{
+  "rea-video": {"url": "https://github.com/JuneYaooo/rea-video.git", "commit": "52d2e0a2007272dc565961aba6fd198feba99139", "license": "Apache-2.0"},
+  "youtube-agent-skill": {"url": "https://github.com/Jakeschincariol/youtube-agent-skill.git", "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6", "license": "MIT"},
+  "storytelling-skills": {"url": "https://github.com/yaxeen/storytelling-skills.git", "commit": "24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f", "license": "MIT"},
+  "stickman-video-director": {"url": "https://github.com/doorlessai/stickman-video-director.git", "commit": "a2c66da7f8865c0f1463d2f465c48581a0039683", "license": "MIT (bundled audio/fonts may differ; check per asset)"},
+  "stick-figure-studio": {"url": "https://github.com/mariobilly/stick-figure-studio.git", "commit": "448879a5360bd73f74eea3ee4c2dacaf4e070649", "license": "MIT"},
+  "claude-stickman-shorts": {"url": "https://github.com/SyedBahjat/claude-stickman-shorts.git", "commit": "2fb64aa5c3e8a1df59a7cdd1651126cdc9cc2d9e", "license": "MIT (uses Remotion, which has its own company licence)"},
+  "ink-wash": {"url": "https://github.com/costacx/ink-wash.git", "commit": "295c01c5f83d3ea6d1a12bec6d83b41badf7b1f9", "license": "MIT (code only: the CostaCX name, seal and robot character are not covered, do not use them)"}
+}

@@ -1,0 +1,33 @@
+# keys
+.env
+.env.*
+!.env.example
+# tools and models, rebuilt by scripts/setup.ps1
+.venv/
+.venv-tts/
+node_modules/
+__pycache__/
+external/
+models/
+# third-party skills; only ours are kept
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/horror-video/
+!.claude/skills/horror-reel/
+# other people's videos and everything cut from them
+references/*
+!references/channels/
+# made by the scripts, or too big
+output/
+episodes/*/render/
+*.wav
+*.mp3
+*.mp4
+*.csv
+# stories not posted yet (this repository is public)
+series/
+episodes/*
+!episodes/001-ma-da/
+episodes/001-ma-da/audio/
+!**/.gitkeep

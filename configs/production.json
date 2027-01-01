@@ -1,0 +1,22 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "target_minutes": 10,
+ "script_words": [
+  1400,
+  1700
+ ],
+ "language": "en-US",
+ "tts_voice": {
+  "en": "kokoro:am_onyx",
+  "vi": "vieneu:Đức Trí"
+ },
+ "palette": [
+  "#0b0c10",
+  "#c3c4b8",
+  "#d68e3e"
+ ],
+ "stickman_style": "ink-wash",
+ "paid_services_allowed": false
+}
